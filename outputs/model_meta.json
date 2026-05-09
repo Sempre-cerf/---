@@ -1,0 +1,16 @@
+{
+  "feature_cols": [
+    "hour",
+    "dayofweek",
+    "is_weekend",
+    "is_peak",
+    "is_holiday",
+    "lag_1",
+    "lag_2",
+    "lag_3"
+  ],
+  "target_zone": 132,
+  "lag_hours": 3,
+  "nn_mae": 45.16800308227539,
+  "rf_mae": 39.88866666666666
+}

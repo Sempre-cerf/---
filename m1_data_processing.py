@@ -227,3 +227,26 @@ if __name__ == "__main__":
         print("前5行预览：")
         print(df_final.head())
         print(f"最终数据集形状：{df_final.shape}")
+        """
+M2: 分析可视化模块 - 纽约黄色出租车出行数据分析
+要求：4项分析，每项至少1张图表，自动保存至 outputs/ 目录
+1. 出行需求时间规律（分小时、分工作日/周末展示平均订单量）
+2. 区域热度分析（上下客量最高的 TOP 10 区域及高峰时段分布）
+3. 车费影响因素分析（距离、时段、乘客人数与车费的关系）
+4. 自选一项分析（建议：行程时长与速度的关系，或付款方式分布）
+"""
+
+import os
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+from datetime import datetime
+
+# 设置绘图风格和中文显示（避免中文乱码）
+plt.style.use('seaborn-v0_8-darkgrid')
+sns.set_palette("Set2")
+# 如果有中文字体需求，可取消下面注释并指定系统已有的中文字体（如SimHei）
+# plt.rcParams['font.sans-serif'] = ['SimHei']   # 用于显示中文
+# plt.rcParams['axes.unicode_minus'] = False     # 解决负号显示问题
+
